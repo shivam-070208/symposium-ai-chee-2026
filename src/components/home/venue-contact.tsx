@@ -88,7 +88,7 @@ export const VenueContactSection = () => {
                   </h4>
 
                   <p className="mt-2 text-sm leading-6 text-bodytext">
-                    21–22 November 2026
+                    22–23 December 2026
                   </p>
                 </div>
               </div>

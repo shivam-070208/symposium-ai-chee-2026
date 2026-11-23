@@ -20,7 +20,7 @@ const symposiumDetails = [
     id: "dates",
     icon: CalendarDays,
     label: "SYMPOSIUM DATES",
-    value: "21–22 November 2026",
+    value: "22–23 December 2026",
     href: "#important-dates",
   },
   {

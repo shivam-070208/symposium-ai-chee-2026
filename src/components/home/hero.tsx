@@ -60,7 +60,7 @@ export const HeroSection = () => {
           <div className="mt-8 flex flex-col gap-4 text-sm font-medium text-[#243C60] sm:flex-row sm:flex-wrap sm:gap-x-7">
             <div className="inline-flex items-center gap-2.5">
               <CalendarDays className="size-[19px] text-[#1457C5]" />
-              <span>21–22 November 2026</span>
+              <span>22–23 December 2026</span>
             </div>
 
             <div className="inline-flex items-center gap-2.5">

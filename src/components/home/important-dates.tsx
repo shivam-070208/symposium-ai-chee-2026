@@ -14,7 +14,7 @@ const importantDates = [
   {
     id: "01",
     label: "SYMPOSIUM DAY ONE",
-    date: "21 November 2026",
+    date: "22 December 2026",
     description: "First day of AI-CHHE 2026.",
     icon: CalendarDays,
     status: "CONFIRMED",
@@ -22,7 +22,7 @@ const importantDates = [
   {
     id: "02",
     label: "SYMPOSIUM DAY TWO",
-    date: "22 November 2026",
+    date: "22 December 2026",
     description: "Second day of AI-CHHE 2026.",
     icon: CalendarDays,
     status: "CONFIRMED",
