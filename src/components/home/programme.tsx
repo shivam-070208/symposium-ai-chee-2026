@@ -14,13 +14,13 @@ const programmeDays = [
     number: "01",
     label: "DAY ONE",
     date: "22 December 2026",
-    weekday: "Saturday",
+    weekday: "Tuesday",
   },
   {
     number: "02",
     label: "DAY TWO",
     date: "23 December 2026",
-    weekday: "Sunday",
+    weekday: "Wednesday",
   },
 ];
 

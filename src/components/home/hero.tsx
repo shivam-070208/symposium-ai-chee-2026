@@ -88,7 +88,7 @@ export const HeroSection = () => {
             </Link>
 
             <a
-              href="https://res.cloudinary.com/dgjj8wywd/raw/upload/v1793694486/ai-chhe-2026/abstracts/jlla738ovekngjc5auab.pdf"
+              href="https://drive.google.com/file/d/16DB8pufho8PW3HYeDmxRtT-dz63GyE4M/view?usp=drivesdk"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[#C9D7E9] bg-white/75 px-7 text-sm font-semibold text-[#18345E] backdrop-blur-sm transition-colors hover:border-[#1457C5] hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
