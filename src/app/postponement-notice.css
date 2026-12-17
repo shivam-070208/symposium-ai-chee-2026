@@ -1,0 +1,85 @@
+.postponement-notice {
+  padding: 48px 24px;
+  background: #f5f4f0;
+}
+
+.postponement-card {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 2fr);
+  gap: 40px;
+  max-width: 1192px;
+  margin: 0 auto;
+  padding: 40px;
+  border: 1px solid #e3d9d7;
+  border-top: 4px solid #943f45;
+  border-radius: 4px;
+  background: #fffdfb;
+  box-shadow: 0 8px 28px rgb(39 26 26 / 5%);
+}
+
+.postponement-header {
+  padding-right: 32px;
+  border-right: 1px solid #e8dedb;
+}
+
+.postponement-badge {
+  display: block;
+  color: #943f45;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.postponement-heading {
+  margin: 14px 0 0;
+  color: #562c32;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3vw, 38px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.postponement-message {
+  color: #414957;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.postponement-message p {
+  margin: 0;
+}
+
+.postponement-message p:first-child {
+  color: #263449;
+  font-weight: 600;
+}
+
+.postponement-message p + p {
+  margin-top: 16px;
+}
+
+.postponement-date {
+  color: #84343c;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .postponement-notice {
+    padding: 28px 16px;
+  }
+
+  .postponement-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 24px;
+  }
+
+  .postponement-header {
+    padding: 0 0 24px;
+    border-right: 0;
+    border-bottom: 1px solid #e8dedb;
+  }
+}

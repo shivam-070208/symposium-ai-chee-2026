@@ -60,7 +60,7 @@ export const HeroSection = () => {
           <div className="mt-8 flex flex-col gap-4 text-sm font-medium text-[#243C60] sm:flex-row sm:flex-wrap sm:gap-x-7">
             <div className="inline-flex items-center gap-2.5">
               <CalendarDays className="size-[19px] text-[#1457C5]" />
-              <span>22–23 December 2026</span>
+              <span>23–24 January 2027</span>
             </div>
 
             <div className="inline-flex items-center gap-2.5">
@@ -88,7 +88,7 @@ export const HeroSection = () => {
             </Link>
 
             <a
-              href="https://drive.google.com/file/d/16DB8pufho8PW3HYeDmxRtT-dz63GyE4M/view?usp=drivesdk"
+              href="https://drive.google.com/file/d/1JlTmEPcC8IrRPfZBkPFTti0GkwiqSszE/view?usp=drivesdk"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[#C9D7E9] bg-white/75 px-7 text-sm font-semibold text-[#18345E] backdrop-blur-sm transition-colors hover:border-[#1457C5] hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
